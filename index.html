@@ -1,0 +1,891 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  >
+
+  <meta name="theme-color" content="#040b18">
+
+  <meta
+    name="description"
+    content="Denil Kobzev, étudiant en BTS SIO SLAM à Paris. Découvrez mes projets web, mes compétences et mon parcours. Disponible pour une alternance ou un stage."
+  >
+
+  <title>Denil Kobzev — Développeur web</title>
+
+  <link
+    rel="icon"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='8' fill='%23040b18'/%3E%3Ctext x='5' y='28' font-family='monospace' font-weight='bold' font-size='24' fill='%2355e5ff'%3EDK%3C/text%3E%3C/svg%3E"
+  >
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <!-- Accessibilité -->
+  <a class="skip-link" href="#about">
+    Aller au contenu
+  </a>
+
+  <!-- Effets visuels -->
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="header">
+    <a
+      href="#home"
+      class="logo"
+      aria-label="Denil Kobzev, accueil"
+    >
+      denil<span>.dev</span><b>_</b>
+    </a>
+
+    <button
+      class="menu-button"
+      type="button"
+      aria-expanded="false"
+      aria-controls="navigation"
+    >
+      Menu
+      <span aria-hidden="true">＋</span>
+    </button>
+
+    <nav id="navigation" aria-label="Navigation principale">
+      <a href="#about">
+        <small>01</small>
+        à propos
+      </a>
+
+      <a href="#skills">
+        <small>02</small>
+        compétences
+      </a>
+
+      <a href="#projects">
+        <small>03</small>
+        projets
+      </a>
+
+      <a href="#experience">
+        <small>04</small>
+        parcours
+      </a>
+
+      <a href="#contact" class="nav-contact">
+        Parlons projet
+        <span aria-hidden="true">↗</span>
+      </a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Accueil -->
+    <section id="home" class="hero">
+      <div class="city" aria-hidden="true"></div>
+      <div class="hero-shade" aria-hidden="true"></div>
+      <div class="scanlines" aria-hidden="true"></div>
+
+      <div class="hero-top mono">
+        <span>PARIS, FRANCE / 48.8566° N</span>
+        <span>PORTFOLIO — 2026</span>
+      </div>
+
+      <div class="hero-content">
+        <div class="availability">
+          <i aria-hidden="true"></i>
+          Disponible pour une alternance / un stage
+        </div>
+
+        <p class="eyebrow">
+          DÉVELOPPEMENT WEB & CRÉATION NUMÉRIQUE
+        </p>
+
+        <h1>
+          DENIL
+          <span class="surname">
+            KOBZEV<span class="title-dot">.</span>
+          </span>
+        </h1>
+
+        <div class="hero-subtitle">
+          <span class="bracket" aria-hidden="true">[</span>
+
+          <p>
+            Du code aux idées.<br>
+            <strong>Des idées aux expériences.</strong>
+          </p>
+
+          <span class="bracket" aria-hidden="true">]</span>
+        </div>
+
+        <div class="hero-actions">
+          <a href="#projects" class="button primary">
+            Explorer mes projets
+            <span aria-hidden="true">↘</span>
+          </a>
+
+          <a
+            href="assets/CV-Denil-Kobzev.pdf"
+            class="button ghost"
+            download
+          >
+            Télécharger mon CV
+            <span aria-hidden="true">↓</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-bottom mono">
+        <span>
+          BTS SIO <b>/</b> OPTION SLAM
+        </span>
+
+        <a href="#about" class="scroll-hint">
+          <span class="mouse" aria-hidden="true"></span>
+          FAIRE DÉFILER
+        </a>
+
+        <span class="hero-index">
+          01 <span>— 06</span>
+        </span>
+      </div>
+    </section>
+
+    <!-- Bandeau des technologies -->
+    <div
+      class="stack-ribbon"
+      aria-label="Technologies utilisées dans mes projets"
+    >
+      <div>
+        <span>NEXT.JS</span>
+        <i aria-hidden="true">✦</i>
+
+        <span>JAVASCRIPT</span>
+        <i aria-hidden="true">✦</i>
+
+        <span>REACT</span>
+        <i aria-hidden="true">✦</i>
+
+        <span>NODE.JS</span>
+        <i aria-hidden="true">✦</i>
+
+        <span>EXPRESS</span>
+        <i aria-hidden="true">✦</i>
+
+        <span>PRISMA</span>
+        <i aria-hidden="true">✦</i>
+
+        <span>SQL</span>
+        <i aria-hidden="true">✦</i>
+      </div>
+    </div>
+
+    <!-- À propos -->
+    <section id="about" class="section about">
+      <div class="section-label reveal">
+        <span>01 / À PROPOS</span>
+        <span>LE PROFIL DERRIÈRE LE CODE</span>
+      </div>
+
+      <div class="about-grid">
+        <div class="reveal">
+          <h2>
+            Curieux par nature.<br>
+            <span>Développeur</span><br>
+            en devenir.
+          </h2>
+
+          <p class="lead">
+            Je suis Denil, étudiant en BTS SIO option SLAM
+            à MyDigitalSchool Paris.
+          </p>
+
+          <p>
+            Ce qui m’intéresse dans l’informatique :
+            comprendre comment les choses fonctionnent,
+            puis les construire. Je me forme au développement
+            web en passant de la théorie à des projets concrets,
+            de l’interface à la base de données.
+          </p>
+
+          <p>
+            Après une première expérience chez Learni,
+            je souhaite rejoindre une équipe pour approfondir
+            mes compétences, contribuer à ses projets et
+            progresser au contact de développeurs expérimentés.
+          </p>
+
+          <a href="#contact" class="text-link">
+            Construisons la suite ensemble
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+
+        <div class="profile-console reveal">
+          <div class="console-bar">
+            <span class="console-dots" aria-hidden="true">
+              <i></i>
+              <i></i>
+              <i></i>
+            </span>
+
+            <span>denil / profil.ts</span>
+            <span aria-hidden="true">↗</span>
+          </div>
+
+          <div class="code">
+            <div>
+              <em>01</em>
+              <span class="purple">const</span>
+              <span class="cyan">developpeur</span> = {
+            </div>
+
+            <div>
+              <em>02</em>
+              &nbsp;nom:
+              <span class="string">"Denil Kobzev"</span>,
+            </div>
+
+            <div>
+              <em>03</em>
+              &nbsp;localisation:
+              <span class="string">"Paris 11e"</span>,
+            </div>
+
+            <div>
+              <em>04</em>
+              &nbsp;formation:
+              <span class="string">"BTS SIO · SLAM"</span>,
+            </div>
+
+            <div>
+              <em>05</em>
+              &nbsp;objectif:
+              <span class="string">"Développement web"</span>,
+            </div>
+
+            <div>
+              <em>06</em>
+              &nbsp;disponibilite:
+              <span class="string">"Immédiate"</span>,
+            </div>
+
+            <div>
+              <em>07</em>
+              &nbsp;envieApprendre:
+              <span class="purple">true</span>
+            </div>
+
+            <div>
+              <em>08</em>
+              };
+            </div>
+
+            <div class="code-comment">
+              <em>09</em>
+              // Toujours en construction.
+            </div>
+          </div>
+
+          <div class="console-bottom">
+            <span class="cyan" aria-hidden="true">❯</span>
+            Prêt pour une nouvelle expérience
+            <span class="caret" aria-hidden="true"></span>
+          </div>
+
+          <div class="rhythm">
+            <div>
+              <b>1 semaine</b>
+              <span>en entreprise</span>
+            </div>
+
+            <span class="rhythm-plus" aria-hidden="true">+</span>
+
+            <div>
+              <b>1 semaine</b>
+              <span>en formation</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Compétences -->
+    <section id="skills" class="section skills">
+      <div class="section-label reveal">
+        <span>02 / COMPÉTENCES</span>
+        <span>MA BOÎTE À OUTILS</span>
+      </div>
+
+      <div class="heading-row reveal">
+        <h2>
+          Penser. Développer.<br>
+          <span>Faire fonctionner.</span>
+        </h2>
+
+        <p>
+          Les technologies que je mets en pratique dans mes
+          projets et les bases que je continue à développer.
+        </p>
+      </div>
+
+      <div class="skill-grid">
+        <article class="skill-card reveal">
+          <span class="skill-symbol" aria-hidden="true">
+            &lt;/&gt;
+          </span>
+
+          <span class="card-number">01</span>
+
+          <h3>Front-end</h3>
+
+          <p>
+            Construire des interfaces web, structurer les
+            pages et adapter leur affichage aux différents écrans.
+          </p>
+
+          <div class="tags">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>React</span>
+            <span>Next.js</span>
+            <span>Tailwind CSS</span>
+          </div>
+
+          <div class="card-foot">
+            INTERFACES & EXPÉRIENCE UTILISATEUR
+          </div>
+        </article>
+
+        <article class="skill-card reveal">
+          <span class="skill-symbol" aria-hidden="true">
+            { }
+          </span>
+
+          <span class="card-number">02</span>
+
+          <h3>Back-end & données</h3>
+
+          <p>
+            Relier une application à une API, gérer les
+            comptes utilisateurs et manipuler les données.
+          </p>
+
+          <div class="tags">
+            <span>Node.js</span>
+            <span>Express</span>
+            <span>Prisma</span>
+            <span>SQL</span>
+            <span>PostgreSQL</span>
+          </div>
+
+          <div class="card-foot">
+            LOGIQUE & PERSISTANCE
+          </div>
+        </article>
+
+        <article class="skill-card reveal">
+          <span class="skill-symbol" aria-hidden="true">
+            ⌘
+          </span>
+
+          <span class="card-number">03</span>
+
+          <h3>Outils & méthode</h3>
+
+          <p>
+            Versionner le code, déployer un projet et corriger
+            les bugs. Organiser mon travail et documenter
+            mes avancées.
+          </p>
+
+          <div class="tags">
+            <span>Git / GitHub</span>
+            <span>VS Code</span>
+            <span>Vercel</span>
+            <span>Bureautique</span>
+          </div>
+
+          <div class="card-foot">
+            DÉVELOPPEMENT & ORGANISATION
+          </div>
+        </article>
+      </div>
+
+      <p class="skills-note reveal">
+        <span>APPRENTISSAGE CONTINU</span>
+        J’explore aussi les bases de Python et de Java.
+      </p>
+    </section>
+
+    <!-- Projets -->
+    <section id="projects" class="section projects">
+      <div class="section-label reveal">
+        <span>03 / PROJETS SÉLECTIONNÉS</span>
+        <span>DU CONCRET, PAS SEULEMENT DU CODE</span>
+      </div>
+
+      <div class="heading-row reveal">
+        <h2>
+          Mes idées.<br>
+          <span>En application.</span>
+        </h2>
+
+        <a
+          href="https://github.com/temirovdenil-cyber"
+          class="text-link"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Mon GitHub
+          <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+
+      <!-- Projet marketplace -->
+      <article class="project reveal">
+        <a
+          href="https://learni-stage-front.vercel.app/"
+          class="project-art market-art"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Ouvrir le projet marketplace"
+        >
+          <div class="art-top mono">
+            <span>PROJET / 001</span>
+            <span>NEXT.JS</span>
+          </div>
+
+          <div class="market-word">
+            market
+            <span>place</span>
+            <b aria-hidden="true">↗</b>
+          </div>
+
+          <div class="art-bottom">
+            <span>VENTE</span>
+            <span>LOCATION</span>
+            <span>ANNONCES</span>
+          </div>
+
+          <div class="art-grid" aria-hidden="true"></div>
+        </a>
+
+        <div class="project-copy">
+          <div class="project-kicker">
+            01 — PROJET DE STAGE / LEARNI
+          </div>
+
+          <h3>
+            Une marketplace.<br>
+            De multiples possibilités.
+          </h3>
+
+          <p>
+            Développement d’un site de commerce en ligne
+            inspiré des usages d’Amazon et d’AliExpress.
+            Un projet pour mettre en pratique Next.js
+            et concevoir une expérience de navigation
+            autour des annonces.
+          </p>
+
+          <ul class="project-points">
+            <li>Création et affichage des annonces</li>
+            <li>Interfaces de connexion et d’inscription</li>
+            <li>Pages de détail et espace « Mes annonces »</li>
+          </ul>
+
+          <div class="tags">
+            <span>Next.js</span>
+            <span>React</span>
+            <span>Tailwind CSS</span>
+          </div>
+
+          <a
+            href="https://learni-stage-front.vercel.app/"
+            class="text-link"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Découvrir le projet
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- Projet application d’avis -->
+      <article class="project reverse reveal">
+        <a
+          href="https://next-bts-sio.vercel.app/"
+          class="project-art avis-art"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Ouvrir l’application d’avis"
+        >
+          <div class="art-top mono">
+            <span>PROJET / 002</span>
+            <span>FULL-STACK</span>
+          </div>
+
+          <div class="avis-word">
+            <span class="stars" aria-hidden="true">
+              ★★★★★
+            </span>
+
+            <strong>
+              Chaque avis<br>
+              <span>compte.</span>
+            </strong>
+          </div>
+
+          <div class="art-bottom">
+            <span>INTERFACE</span>
+            <span>API</span>
+            <span>BASE DE DONNÉES</span>
+          </div>
+
+          <div class="art-grid" aria-hidden="true"></div>
+        </a>
+
+        <div class="project-copy">
+          <div class="project-kicker">
+            02 — APPLICATION WEB / MDS AVIS
+          </div>
+
+          <h3>
+            Du front au back.<br>
+            Une application complète.
+          </h3>
+
+          <p>
+            Une application d’avis web full-stack qui associe
+            une interface Next.js à une API Express et une
+            base PostgreSQL. Un projet pour comprendre
+            le parcours des données de bout en bout.
+          </p>
+
+          <ul class="project-points">
+            <li>Inscription, connexion et authentification</li>
+            <li>Publication d’avis avec une note de 1 à 5</li>
+            <li>
+              Consultation des avis et réinitialisation
+              du mot de passe
+            </li>
+          </ul>
+
+          <div class="tags">
+            <span>Next.js</span>
+            <span>Express</span>
+            <span>Prisma</span>
+            <span>PostgreSQL</span>
+          </div>
+
+          <a
+            href="https://next-bts-sio.vercel.app/"
+            class="text-link"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Découvrir le projet
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </article>
+    </section>
+
+    <!-- Expériences et formations -->
+    <section id="experience" class="section experience">
+      <div class="section-label reveal">
+        <span>04 / PARCOURS</span>
+        <span>CHAQUE ÉTAPE ME FAIT AVANCER</span>
+      </div>
+
+      <div class="journey-grid">
+        <div class="journey-heading reveal">
+          <h2>
+            Apprendre.<br>
+            Pratiquer.<br>
+            <span>Évoluer.</span>
+          </h2>
+
+          <p>
+            De la gestion et du contact client au développement
+            web : un parcours qui m’a appris à m’organiser,
+            à écouter et à m’adapter.
+          </p>
+
+          <a
+            href="assets/CV-Denil-Kobzev.pdf"
+            class="button ghost"
+            download
+          >
+            Mon parcours en PDF
+            <span aria-hidden="true">↓</span>
+          </a>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-date">
+              2026
+              <span>EXPÉRIENCE</span>
+            </div>
+
+            <h3>
+              Développeur web
+              <small>Stage</small>
+            </h3>
+
+            <h4>Learni</h4>
+
+            <p>
+              Développement d’un site e-commerce avec Next.js
+              et d’une application d’avis full-stack.
+              Participation à la maintenance d’un site :
+              correction de bugs, modification de pages
+              et amélioration de l’affichage.
+            </p>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-date">
+              2025 — 2027
+              <span>FORMATION EN COURS</span>
+            </div>
+
+            <h3>
+              BTS SIO
+              <small>Option SLAM</small>
+            </h3>
+
+            <h4>MyDigitalSchool · Paris 11e</h4>
+
+            <p>
+              Services informatiques aux organisations —
+              solutions logicielles et applications métiers.
+              Une formation tournée vers la programmation
+              et le développement d’applications.
+            </p>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-date">
+              2022 — 2024
+              <span>STAGES</span>
+            </div>
+
+            <h3>Gestionnaire administratif</h3>
+
+            <h4>Racing Club de France · Paris 7e</h4>
+
+            <p>
+              Accueil, gestion et accompagnement de la clientèle
+              à l’aide du logiciel du club.
+            </p>
+
+            <h4 class="second-employer">
+              Manga Story · Paris 11e
+            </h4>
+
+            <p>
+              Accueil des clients, suivi des stocks et de la
+              boutique en ligne, création de publicités digitales.
+            </p>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-date">
+              2022 — 2025
+              <span>FORMATION</span>
+            </div>
+
+            <h3>Bac professionnel AGORA</h3>
+
+            <h4>Lycée Albert de Mun · Paris 7e</h4>
+
+            <p>
+              Assistance à la gestion des organisations et de
+              leurs activités. Organisation, suivi des dossiers
+              et outils numériques.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Langues et centres d’intérêt -->
+    <section class="section beyond">
+      <div class="section-label reveal">
+        <span>05 / AU-DELÀ DU CODE</span>
+        <span>D’AUTRES FAÇONS D’EXPLORER</span>
+      </div>
+
+      <div class="beyond-grid">
+        <div class="reveal">
+          <h2>
+            Ouvert sur<br>
+            <span>le monde.</span>
+          </h2>
+
+          <div class="languages">
+            <div>
+              <b>Français</b>
+              <span>Bilingue</span>
+            </div>
+
+            <div>
+              <b>Russe</b>
+              <span>Langue maternelle</span>
+            </div>
+
+            <div>
+              <b>Anglais</b>
+              <span>Niveau B2</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="interests reveal">
+          <p class="eyebrow">
+            CE QUI NOURRIT MA CURIOSITÉ
+          </p>
+
+          <div>
+            <span>01</span>
+            <h3>Informatique</h3>
+            <b>Technologies & création</b>
+          </div>
+
+          <div>
+            <span>02</span>
+            <h3>Sport</h3>
+            <b>Énergie & régularité</b>
+          </div>
+
+          <div>
+            <span>03</span>
+            <h3>Linguistique</h3>
+            <b>Langues & cultures</b>
+          </div>
+
+          <div>
+            <span>04</span>
+            <h3>Art</h3>
+            <b>Inspiration & regard</b>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact">
+      <div class="contact-city" aria-hidden="true"></div>
+
+      <div class="section-label reveal">
+        <span>06 / CONTACT</span>
+        <span>LA SUITE COMMENCE ICI</span>
+      </div>
+
+      <div class="contact-inner reveal">
+        <div class="availability">
+          <i aria-hidden="true"></i>
+          Disponible immédiatement
+        </div>
+
+        <h2>
+          Et si on créait<br>
+          <span>la suite ensemble ?</span>
+        </h2>
+
+        <p>
+          Vous cherchez un alternant motivé en développement web ?<br>
+          Échangeons sur vos projets et sur ce que je peux
+          apporter à votre équipe.
+        </p>
+
+        <a
+          href="mailto:temirovdenil@gmail.com"
+          class="contact-email"
+        >
+          temirovdenil@gmail.com
+          <span aria-hidden="true">↗</span>
+        </a>
+
+        <div class="contact-actions">
+          <a
+            href="mailto:temirovdenil@gmail.com"
+            class="button primary"
+          >
+            M’envoyer un message
+            <span aria-hidden="true">↗</span>
+          </a>
+
+          <button
+            id="copy-email"
+            class="button ghost"
+            type="button"
+          >
+            Copier l’adresse
+            <span aria-hidden="true">⧉</span>
+          </button>
+        </div>
+
+        <p
+          id="copy-feedback"
+          class="copy-feedback"
+          role="status"
+        ></p>
+
+        <p class="contact-phone">
+          <a href="tel:+33660230162">
+            06 60 23 01 62
+          </a>
+        </p>
+
+        <div class="contact-details mono">
+          <span>PARIS & ÎLE-DE-FRANCE</span>
+          <span>1 SEM. ENTREPRISE / 1 SEM. FORMATION</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pied de page -->
+  <footer>
+    <a href="#home" class="logo">
+      denil<span>.dev</span><b>_</b>
+    </a>
+
+    <span>© 2026 Denil Kobzev</span>
+
+    <div>
+      <a
+        href="https://github.com/temirovdenil-cyber"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        GitHub ↗
+      </a>
+
+      <a
+        href="https://www.linkedin.com/in/denil-temirov-9168bb398/"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        LinkedIn ↗
+      </a>
+
+      <a href="#home" aria-label="Retour en haut">
+        ↑
+      </a>
+    </div>
+  </footer>
+</body>
+</html>
