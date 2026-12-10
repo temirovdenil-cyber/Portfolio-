@@ -10,12 +10,70 @@
 
   <meta name="theme-color" content="#040b18">
 
+  <title>Denil Kobzev – Développeur web junior à Paris | Portfolio</title>
+
   <meta
     name="description"
-    content="Denil Kobzev, étudiant en BTS SIO SLAM à Paris. Découvrez mes projets web, mes compétences et mon parcours. Disponible pour une alternance ou un stage."
+    content="Portfolio de Denil Kobzev, développeur web en BTS SIO SLAM à Paris. Projets Next.js, React, Node.js et PostgreSQL. Disponible pour une alternance ou un stage."
   >
 
-  <title>Denil Kobzev — Développeur web</title>
+  <meta name="author" content="Denil Kobzev">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+
+  <!-- ⚠️ Remplace https://ton-site.com par l'adresse réelle de ton portfolio (ici, dans robots.txt et dans sitemap.xml) -->
+  <link rel="canonical" href="https://ton-site.com/">
+
+  <!-- Aperçu de partage (LinkedIn, Discord, Facebook…) -->
+  <meta property="og:type" content="profile">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:site_name" content="Denil Kobzev – Portfolio">
+  <meta property="og:title" content="Denil Kobzev – Développeur web junior à Paris">
+  <meta property="og:description" content="Projets Next.js, React, Node.js et PostgreSQL. Étudiant en BTS SIO SLAM, disponible pour une alternance.">
+  <meta property="og:url" content="https://ton-site.com/">
+  <meta property="og:image" content="https://ton-site.com/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Denil Kobzev, développeur web à Paris">
+  <meta property="profile:first_name" content="Denil">
+  <meta property="profile:last_name" content="Kobzev">
+
+  <!-- Aperçu de partage sur X / Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Denil Kobzev – Développeur web junior à Paris">
+  <meta name="twitter:description" content="Projets Next.js, React, Node.js et PostgreSQL. Disponible pour une alternance.">
+  <meta name="twitter:image" content="https://ton-site.com/assets/og-image.png">
+
+  <!-- Données structurées : aide Google à comprendre qui tu es -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Denil Kobzev",
+    "alternateName": "Denil Temirov",
+    "jobTitle": "Développeur web junior",
+    "description": "Étudiant en BTS SIO option SLAM à MyDigitalSchool Paris, à la recherche d'une alternance en développement web.",
+    "url": "https://ton-site.com/",
+    "image": "https://ton-site.com/assets/og-image.png",
+    "email": "mailto:temirovdenil@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Paris",
+      "addressCountry": "FR"
+    },
+    "alumniOf": {
+      "@type": "EducationalOrganization",
+      "name": "MyDigitalSchool Paris"
+    },
+    "knowsAbout": ["Développement web", "JavaScript", "React", "Next.js", "Node.js", "Express", "Prisma", "SQL", "PostgreSQL"],
+    "knowsLanguage": ["fr", "ru", "en"],
+    "sameAs": [
+      "https://github.com/temirovdenil-cyber",
+      "https://www.linkedin.com/in/denil-temirov-9168bb398/"
+    ]
+  }
+  </script>
+
+  <link rel="preload" as="image" href="assets/cyber-city.webp" type="image/webp">
 
   <link
     rel="icon"
@@ -27,16 +85,14 @@
 </head>
 
 <body>
-  <!-- Accessibilité -->
+
   <a class="skip-link" href="#about">
     Aller au contenu
   </a>
 
-  <!-- Effets visuels -->
   <div class="scroll-progress" aria-hidden="true"></div>
   <div class="cursor-glow" aria-hidden="true"></div>
 
-  <!-- Navigation -->
   <header class="header">
     <a
       href="#home"
@@ -85,7 +141,7 @@
   </header>
 
   <main>
-    <!-- Accueil -->
+
     <section id="home" class="hero">
       <div class="city" aria-hidden="true"></div>
       <div class="hero-shade" aria-hidden="true"></div>
@@ -131,9 +187,10 @@
           </a>
 
           <a
-            href="assets/CV-Denil-Kobzev.pdf"
+            href="assets/cv.pdf"
             class="button ghost"
-            download
+            target="_blank"
+            rel="noopener noreferrer"
           >
             Télécharger mon CV
             <span aria-hidden="true">↓</span>
@@ -156,8 +213,6 @@
         </span>
       </div>
     </section>
-
-    <!-- Bandeau des technologies -->
     <div
       class="stack-ribbon"
       aria-label="Technologies utilisées dans mes projets"
@@ -315,8 +370,6 @@
         </div>
       </div>
     </section>
-
-    <!-- Compétences -->
     <section id="skills" class="section skills">
       <div class="section-label reveal">
         <span>02 / COMPÉTENCES</span>
@@ -424,8 +477,6 @@
         J’explore aussi les bases de Python et de Java.
       </p>
     </section>
-
-    <!-- Projets -->
     <section id="projects" class="section projects">
       <div class="section-label reveal">
         <span>03 / PROJETS SÉLECTIONNÉS</span>
@@ -448,8 +499,6 @@
           <span aria-hidden="true">↗</span>
         </a>
       </div>
-
-      <!-- Projet marketplace -->
       <article class="project reveal">
         <a
           href="https://learni-stage-front.vercel.app/"
@@ -519,8 +568,6 @@
           </a>
         </div>
       </article>
-
-      <!-- Projet application d’avis -->
       <article class="project reverse reveal">
         <a
           href="https://next-bts-sio.vercel.app/"
@@ -622,9 +669,10 @@
           </p>
 
           <a
-            href="assets/CV-Denil-Kobzev.pdf"
+            href="assets/cv.pdf"
             class="button ghost"
-            download
+            target="_blank"
+            rel="noopener noreferrer"
           >
             Mon parcours en PDF
             <span aria-hidden="true">↓</span>

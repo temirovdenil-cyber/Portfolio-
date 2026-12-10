@@ -1,25 +1,20 @@
-
 const reducedMotion = window.matchMedia(
   "(prefers-reduced-motion: reduce)"
 );
 
 const menuButton = document.querySelector(".menu-button");
 const navigation = document.querySelector("#navigation");
-
 function closeMenu() {
   navigation.classList.remove("open");
   menuButton.setAttribute("aria-expanded", "false");
 }
-
 menuButton.addEventListener("click", () => {
   const isOpen = navigation.classList.toggle("open");
-
   menuButton.setAttribute(
     "aria-expanded",
     String(isOpen)
   );
 });
-
 navigation.querySelectorAll("a").forEach((link) => {
   link.addEventListener("click", closeMenu);
 });
@@ -44,7 +39,6 @@ document.addEventListener("click", (event) => {
     closeMenu();
   }
 });
-
 const desktopMedia = window.matchMedia("(min-width: 761px)");
 
 desktopMedia.addEventListener("change", (event) => {
@@ -68,8 +62,6 @@ if (
       entries.forEach((entry) => {
         if (entry.isIntersecting) {
           entry.target.classList.add("visible");
-
-          // Une section ne s’anime qu’une fois.
           revealObserver.unobserve(entry.target);
         }
       });
@@ -130,12 +122,10 @@ window.addEventListener(
   requestScrollUpdate,
   { passive: true }
 );
-
 window.addEventListener(
   "resize",
   requestScrollUpdate
 );
-
 window.addEventListener(
   "load",
   requestScrollUpdate
@@ -148,28 +138,23 @@ const finePointer = window.matchMedia("(pointer: fine)");
 let pointerScheduled = false;
 let pointerX = -1000;
 let pointerY = -1000;
-
 function updatePointerGlow() {
   document.documentElement.style.setProperty(
-    "--x",
-    `${pointerX}px`
+"--x",
+`${pointerX}px`
   );
-
   document.documentElement.style.setProperty(
     "--y",
     `${pointerY}px`
   );
-
   pointerScheduled = false;
 }
-
 window.addEventListener(
   "pointermove",
   (event) => {
     if (!finePointer.matches || reducedMotion.matches) {
       return;
     }
-
     pointerX = event.clientX;
     pointerY = event.clientY;
 
@@ -185,27 +170,18 @@ document.documentElement.addEventListener(
   () => {
     pointerX = -1000;
     pointerY = -1000;
-
     updatePointerGlow();
   }
 );
-
-
 const copyEmailButton = document.querySelector("#copy-email");
 const copyFeedback = document.querySelector("#copy-feedback");
-
 const emailAddress = "temirovdenil@gmail.com";
-
 let feedbackTimeout;
-
 copyEmailButton.addEventListener("click", async () => {
   window.clearTimeout(feedbackTimeout);
-
   try {
     await navigator.clipboard.writeText(emailAddress);
-
     copyFeedback.textContent = "Adresse copiée !";
-
     feedbackTimeout = window.setTimeout(() => {
       copyFeedback.textContent = "";
     }, 4000);
@@ -213,13 +189,10 @@ copyEmailButton.addEventListener("click", async () => {
     copyFeedback.textContent =
       `Adresse à copier : ${emailAddress}`;
   }
-});
-
-
+})
 reducedMotion.addEventListener("change", (event) => {
   if (event.matches) {
     document.documentElement.classList.remove("js-motion");
-
     revealElements.forEach((element) => {
       element.classList.add("visible");
     });
@@ -227,14 +200,10 @@ reducedMotion.addEventListener("change", (event) => {
     if (revealObserver) {
       revealObserver.disconnect();
     }
-
     city.style.translate = "none";
-
     pointerX = -1000;
     pointerY = -1000;
-
     updatePointerGlow();
   }
-
   requestScrollUpdate();
 });
